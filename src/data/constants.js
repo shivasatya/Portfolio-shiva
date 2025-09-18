@@ -5,7 +5,7 @@ export const Bio = {
   ],
   description:
     "I am a motivated and versatile individual, always eager to take on new challenges. With a passion for learning I am dedicated to delivering high-quality results. With a positive attitude and a growth mindset, I am ready to make a meaningful contribution and achieve great things.",
-  github: "https://github.com/shivasatya",
+  github: "https://github.com/MadalaSivaChowdary",
   resume:
     "https://drive.google.com/file/d/1qEtXDVp6vigfk8OFGQAB7hUV1bKxD2-j/view",
   linkedin: "https://www.linkedin.com/in/siva--madala/",
@@ -249,3 +249,4 @@ export const TimeLineData = [
   { year: 2023, text: "I shifted my job to LegalE Innovation Private Limited, a software company." },
   { year: 2024, text: "Currently, I am working at LegalE Innovation Private Limited, a software company. " },
 ];
+
