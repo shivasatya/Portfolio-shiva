@@ -7,7 +7,7 @@ export const Bio = {
     "I am a motivated and versatile individual, always eager to take on new challenges. With a passion for learning I am dedicated to delivering high-quality results. With a positive attitude and a growth mindset, I am ready to make a meaningful contribution and achieve great things.",
   github: "https://github.com/MadalaSivaChowdary",
   resume:
-    "https://drive.google.com/file/d/1qEtXDVp6vigfk8OFGQAB7hUV1bKxD2-j/view",
+    "https://drive.google.com/file/d/1azz-Wydzod0Npet01YpgYMDmnerETJnN/view?usp=drive_link",
   linkedin: "https://www.linkedin.com/in/siva--madala/",
   insta: "https://www.instagram.com/madhaleshiva/",
   facebook: "https://www.facebook.com/people/Shiva-Chowdary/pfbid037e4wBWJq7DNkM96P4a8nsfPCi8WEzYC98aJsRPsuyouGromZC9QAGC1g8ghLpDqcl/",
@@ -166,7 +166,7 @@ export const experiences = [
   {
     id: 1,
     img: "https://static.vecteezy.com/system/resources/thumbnails/007/252/639/small/labor-law-lawyer-legal-business-internet-technology-concept-photo.jpg",
-    role: "Java full stack developer",
+    role: "Software Developer",
     company: "LegalE Innovation Private Limited",
     date: "April 2023 to Nov 2024",
     desc: "Working on the Backend and frontend of the web application using java,Spring Boot,microservices ReactJS, and Redux ",
@@ -183,6 +183,28 @@ export const experiences = [
       "CSS",
       "JavaScript",
     ],
+  },
+     {
+    id: 2,
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtzH2LQVwYBGzoY5fWLUeuF7B5CtgS3tDhVBmydbB-CvjW0Mla1A5_GWQ&s=10",
+    role: "software engineer",
+    company: "Prodat IT Solutions India Pvt Ltd",
+    date: "September 2025 – Present",
+    desc: "Working on the Backend and frontend of the web application using java,Spring Boot,microservices ReactJS, and Redux ",
+   skills: [
+  "Java",
+  "Spring Boot",
+  "Microservices",
+  "ReactJS",
+  "Redux",
+  "JavaScript",
+  "HTML",
+  "CSS",
+  "Docker",
+  "AWS",
+  "Jenkins",
+  "Claude AI",
+   ],
   },
   
 ];
